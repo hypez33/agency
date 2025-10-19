@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-background: #0b0b0c;
+  --color-foreground: #f8f6f0;
+  --color-muted: #1c1c1f;
+  --color-border: rgba(255, 255, 255, 0.08);
+  --color-gold: #d4af37;
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-midnight text-slate-100 font-sans antialiased;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    circle at top,
+    rgba(212, 175, 55, 0.12),
+    transparent 55%
+  );
+  z-index: -1;
+}
+
+.scrollbar-thin {
+  scrollbar-width: thin;
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 6px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: rgba(212, 175, 55, 0.55);
+  border-radius: 9999px;
+}
+
+.glass {
+  @apply bg-slate-900/65 backdrop-blur-lg border border-white/10;
+}
+
+.focus-ring {
+  @apply focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

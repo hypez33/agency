@@ -1,0 +1,13 @@
+<svg width="180" height="48" viewBox="0 0 180 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="180" height="48" rx="12" fill="#0B0B0C"/>
+  <rect width="180" height="48" rx="12" fill="url(#grad)" fill-opacity="0.4"/>
+  <defs>
+    <linearGradient id="grad" x1="0" y1="0" x2="180" y2="48" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D4AF37" stop-opacity="0"/>
+      <stop offset="0.52" stop-color="#D4AF37"/>
+      <stop offset="1" stop-color="#D4AF37" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <text x="90" y="29" font-family="'Helvetica Neue', 'Arial', sans-serif" font-size="20" fill="#F8F6F0" text-anchor="middle" letter-spacing="6">SICKO</text>
+  <text x="90" y="41" font-family="'Helvetica Neue', 'Arial', sans-serif" font-size="12" fill="#D4AF37" text-anchor="middle" letter-spacing="4">MEDIA</text>
+</svg>
